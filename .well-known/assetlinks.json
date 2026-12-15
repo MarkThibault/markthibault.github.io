@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.markthibault.sightwords",
+        "sha256_cert_fingerprints": ["FA:4D:6C:54:3B:1E:88:AA:3D:38:51:33:42:79:93:42:95:52:C5:CB:E4:AF:89:23:00:12:08:9F:9F:A4:C1:B8"]
+      }
+    }]
