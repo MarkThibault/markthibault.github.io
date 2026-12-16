@@ -1,12 +1,17 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.markthibault.sightwords",
-    "sha256_cert_fingerprints": [
-      "FA:4D:6C:54:3B:1E:88:AA:3D:38:51:33:42:79:93:42:95:52:C5:CB:E4:AF:89:23:00:12:08:9F:9F:A4:C1:B8",
-      "A1:4C:B3:EC:89:3A:D9:98:E8:A5:70:72:22:72:33:FA:C2:8B:08:29:3D:93:1F:16:08:74:26:71:F9:DC:32:EA",
-      "55:C8:F2:50:1B:AB:E8:7C:77:D1:63:C7:AF:E7:11:E2:00:70:07:BA:81:3E:BF:26:78:FC:75:93:FA:37:F6:2F"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.markthibault.sightwords",
+      "sha256_cert_fingerprints": [
+        "FA:4D:6C:54:3B:1E:88:AA:3D:38:51:33:42:79:93:42:95:52:C5:CB:E4:AF:89:23:00:12:08:9F:9F:A4:C1:B8",
+        "B6:2D:A2:5E:C0:E9:6B:44:AE:1C:1B:42:A8:34:69:FA:B6:A3:51:B5:7F:37:E8:97:70:20:A4:21:2B:8E:1B:E7",
+        "A1:4C:B3:EC:89:3A:D9:98:E8:A5:70:72:22:72:33:FA:C2:8B:08:29:3D:93:1F:16:08:74:26:71:F9:DC:32:EA",
+        "55:C8:F2:50:1B:AB:E8:7C:77:D1:63:C7:AF:E7:11:E2:00:70:07:BA:81:3E:BF:26:78:FC:75:93:FA:37:F6:2F"
+      ]
+    }
   }
-}]
+]
